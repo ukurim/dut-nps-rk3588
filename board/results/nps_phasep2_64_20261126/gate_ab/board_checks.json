@@ -1,0 +1,125 @@
+{
+  "checks": [
+    {
+      "image": "Clip_1_000102.jpg",
+      "case": "dense",
+      "nonzero": 408023,
+      "gate": 1,
+      "packed_equal": true,
+      "six_head_differences": {
+        "reg_p3": 0,
+        "cls_p3": 0,
+        "reg_p4": 0,
+        "cls_p4": 0,
+        "reg_p2": 0,
+        "cls_p2": 0
+      }
+    },
+    {
+      "image": "Clip_1_000102.jpg",
+      "case": "zero",
+      "nonzero": 0,
+      "gate": 0,
+      "packed_equal": true,
+      "six_head_differences": {
+        "reg_p3": 0,
+        "cls_p3": 0,
+        "reg_p4": 0,
+        "cls_p4": 0,
+        "reg_p2": 0,
+        "cls_p2": 0
+      }
+    },
+    {
+      "image": "Clip_1_000102.jpg",
+      "case": "last_pixel_one",
+      "nonzero": 1,
+      "gate": 1,
+      "packed_equal": true,
+      "six_head_differences": {
+        "reg_p3": 0,
+        "cls_p3": 0,
+        "reg_p4": 0,
+        "cls_p4": 0,
+        "reg_p2": 0,
+        "cls_p2": 0
+      }
+    },
+    {
+      "image": "Clip_1_000102.jpg",
+      "case": "video",
+      "nonzero": 0,
+      "gate": 0,
+      "packed_equal": true,
+      "six_head_differences": {
+        "reg_p3": 0,
+        "cls_p3": 0,
+        "reg_p4": 0,
+        "cls_p4": 0,
+        "reg_p2": 0,
+        "cls_p2": 0
+      }
+    },
+    {
+      "image": "Clip_1_000103.jpg",
+      "case": "dense",
+      "nonzero": 408023,
+      "gate": 1,
+      "packed_equal": true,
+      "six_head_differences": {
+        "reg_p3": 0,
+        "cls_p3": 0,
+        "reg_p4": 0,
+        "cls_p4": 0,
+        "reg_p2": 0,
+        "cls_p2": 0
+      }
+    },
+    {
+      "image": "Clip_1_000103.jpg",
+      "case": "zero",
+      "nonzero": 0,
+      "gate": 0,
+      "packed_equal": true,
+      "six_head_differences": {
+        "reg_p3": 0,
+        "cls_p3": 0,
+        "reg_p4": 0,
+        "cls_p4": 0,
+        "reg_p2": 0,
+        "cls_p2": 0
+      }
+    },
+    {
+      "image": "Clip_1_000103.jpg",
+      "case": "last_pixel_one",
+      "nonzero": 1,
+      "gate": 1,
+      "packed_equal": true,
+      "six_head_differences": {
+        "reg_p3": 0,
+        "cls_p3": 0,
+        "reg_p4": 0,
+        "cls_p4": 0,
+        "reg_p2": 0,
+        "cls_p2": 0
+      }
+    },
+    {
+      "image": "Clip_1_000103.jpg",
+      "case": "video",
+      "nonzero": 179981,
+      "gate": 1,
+      "packed_equal": true,
+      "six_head_differences": {
+        "reg_p3": 0,
+        "cls_p3": 0,
+        "reg_p4": 0,
+        "cls_p4": 0,
+        "reg_p2": 0,
+        "cls_p2": 0
+      }
+    }
+  ],
+  "frequency_hz": 1000000000
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "case": "blank",
+    "different_elements": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": "last_pixel_one",
+    "different_elements": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": "sparse",
+    "different_elements": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": "dense",
+    "different_elements": [
+      0,
+      0
+    ]
+  }
+]

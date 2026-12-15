@@ -1,0 +1,282 @@
+{
+  "original": [
+    {
+      "op": "InputOperator",
+      "name": "InputOperator:p2_feature",
+      "target": "CPU",
+      "mean_ms": 0.003
+    },
+    {
+      "op": "InputOperator",
+      "name": "InputOperator:residual",
+      "target": "CPU",
+      "mean_ms": 0.0017
+    },
+    {
+      "op": "Conv",
+      "name": "(unnamed)",
+      "target": "NPU",
+      "mean_ms": 1.6584
+    },
+    {
+      "op": "ReduceMax",
+      "name": "ReduceMax:/ReduceMax",
+      "target": "CPU",
+      "mean_ms": 3.0761
+    },
+    {
+      "op": "Greater",
+      "name": "Greater:/Greater",
+      "target": "CPU",
+      "mean_ms": 0.0141
+    },
+    {
+      "op": "Cast",
+      "name": "Cast:/Cast",
+      "target": "NPU",
+      "mean_ms": 0.0417
+    },
+    {
+      "op": "Mul",
+      "name": "Mul:/Mul",
+      "target": "NPU",
+      "mean_ms": 0.0341
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/encoder/project/Conv",
+      "target": "NPU",
+      "mean_ms": 1.2089
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/encoder/spatial/Conv",
+      "target": "NPU",
+      "mean_ms": 1.0196
+    },
+    {
+      "op": "Conv",
+      "name": "Conv:/encoder/output/Conv",
+      "target": "NPU",
+      "mean_ms": 0.2235
+    },
+    {
+      "op": "Concat",
+      "name": "Concat:/Concat",
+      "target": "NPU",
+      "mean_ms": 0.412
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/interaction/interaction.0/interaction.0.0/Conv",
+      "target": "NPU",
+      "mean_ms": 1.0599
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/interaction/interaction.1/interaction.1.0/Conv",
+      "target": "NPU",
+      "mean_ms": 1.1678
+    },
+    {
+      "op": "Conv",
+      "name": "Conv:/interaction/interaction.2/Conv",
+      "target": "NPU",
+      "mean_ms": 0.36069999999999997
+    },
+    {
+      "op": "Mul",
+      "name": "Mul:/Mul_1",
+      "target": "NPU",
+      "mean_ms": 0.3271
+    },
+    {
+      "op": "Add",
+      "name": "Add:/Add",
+      "target": "NPU",
+      "mean_ms": 0.4011
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/reg/reg.0/conv/Conv",
+      "target": "NPU",
+      "mean_ms": 2.1407
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/cls/cls.0/conv/Conv",
+      "target": "NPU",
+      "mean_ms": 1.0009
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/reg/reg.1/conv/Conv",
+      "target": "NPU",
+      "mean_ms": 3.2371
+    },
+    {
+      "op": "Conv",
+      "name": "Conv:/reg/reg.2/Conv",
+      "target": "NPU",
+      "mean_ms": 0.7059
+    },
+    {
+      "op": "OutputOperator",
+      "name": "OutputOperator:reg_p2",
+      "target": "CPU",
+      "mean_ms": 0.0733
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/cls/cls.1/conv/Conv",
+      "target": "NPU",
+      "mean_ms": 1.0175
+    },
+    {
+      "op": "Conv",
+      "name": "Conv:/cls/cls.2/Conv",
+      "target": "NPU",
+      "mean_ms": 0.2398
+    },
+    {
+      "op": "OutputOperator",
+      "name": "OutputOperator:cls_p2",
+      "target": "CPU",
+      "mean_ms": 0.020300000000000002
+    }
+  ],
+  "external": [
+    {
+      "op": "InputOperator",
+      "name": "InputOperator:p2_feature",
+      "target": "CPU",
+      "mean_ms": 0.0035
+    },
+    {
+      "op": "InputOperator",
+      "name": "InputOperator:residual",
+      "target": "CPU",
+      "mean_ms": 0.0014
+    },
+    {
+      "op": "InputOperator",
+      "name": "InputOperator:residual_present",
+      "target": "CPU",
+      "mean_ms": 0.0018
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/encoder/project/Conv",
+      "target": "NPU",
+      "mean_ms": 0.7321
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/encoder/spatial/Conv",
+      "target": "NPU",
+      "mean_ms": 0.8957
+    },
+    {
+      "op": "Conv",
+      "name": "Conv:/encoder/output/Conv",
+      "target": "NPU",
+      "mean_ms": 0.1885
+    },
+    {
+      "op": "Concat",
+      "name": "Concat:/Concat",
+      "target": "NPU",
+      "mean_ms": 0.3317
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/interaction/interaction.0/interaction.0.0/Conv",
+      "target": "NPU",
+      "mean_ms": 0.9588
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/interaction/interaction.1/interaction.1.0/Conv",
+      "target": "NPU",
+      "mean_ms": 1.0236
+    },
+    {
+      "op": "Conv",
+      "name": "Conv:/interaction/interaction.2/Conv",
+      "target": "NPU",
+      "mean_ms": 0.3372
+    },
+    {
+      "op": "Conv",
+      "name": "(unnamed)",
+      "target": "NPU",
+      "mean_ms": 0.0252
+    },
+    {
+      "op": "Mul",
+      "name": "Mul:/Mul",
+      "target": "NPU",
+      "mean_ms": 0.023399999999999997
+    },
+    {
+      "op": "Mul",
+      "name": "Mul:/Mul_1",
+      "target": "NPU",
+      "mean_ms": 0.26239999999999997
+    },
+    {
+      "op": "Add",
+      "name": "Add:/Add",
+      "target": "NPU",
+      "mean_ms": 0.31810000000000005
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/reg/reg.0/conv/Conv",
+      "target": "NPU",
+      "mean_ms": 1.8699000000000001
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/cls/cls.0/conv/Conv",
+      "target": "NPU",
+      "mean_ms": 0.9077000000000001
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/reg/reg.1/conv/Conv",
+      "target": "NPU",
+      "mean_ms": 3.0168000000000004
+    },
+    {
+      "op": "Conv",
+      "name": "Conv:/reg/reg.2/Conv",
+      "target": "NPU",
+      "mean_ms": 0.6547000000000001
+    },
+    {
+      "op": "OutputOperator",
+      "name": "OutputOperator:reg_p2",
+      "target": "CPU",
+      "mean_ms": 0.0715
+    },
+    {
+      "op": "ConvExSwish",
+      "name": "Conv:/cls/cls.1/conv/Conv",
+      "target": "NPU",
+      "mean_ms": 0.8913
+    },
+    {
+      "op": "Conv",
+      "name": "Conv:/cls/cls.2/Conv",
+      "target": "NPU",
+      "mean_ms": 0.2125
+    },
+    {
+      "op": "OutputOperator",
+      "name": "OutputOperator:cls_p2",
+      "target": "CPU",
+      "mean_ms": 0.021
+    }
+  ]
+}
