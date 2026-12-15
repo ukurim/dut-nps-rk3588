@@ -1,0 +1,22 @@
+[
+  {
+    "image": "Clip_1_000082.jpg",
+    "tracked": 0,
+    "inliers": 0,
+    "affine_max_abs": 0.0,
+    "residual_max_lsb": 0,
+    "residual_mean_lsb": 0.0,
+    "diff_pixels": 0,
+    "nonzero": 0
+  },
+  {
+    "image": "Clip_1_000083.jpg",
+    "tracked": 998,
+    "inliers": 919,
+    "affine_max_abs": 0.0,
+    "residual_max_lsb": 1,
+    "residual_mean_lsb": 0.0064013671875,
+    "diff_pixels": 2622,
+    "nonzero": 186616
+  }
+]

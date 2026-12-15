@@ -1,0 +1,31 @@
+{
+  "source": "RK3588_NPS_PhaseP2_64_AdaptedR0_20261126",
+  "members_checked": 21,
+  "files": {
+    "README.md": "18ce957fb01997e37ccf8a0671af694b0bd55a0a0ffd77e7b4925dc303e176e5",
+    "detect.py": "b34e4e4726a82f0e339e033d59fe9988630cd632a6b93cd5e63d9ae921d324b7",
+    "motion.py": "27beda01943bc2c5d95de6db154b7828861aadc9424bb7ae417003f1e17dd8da",
+    "g0_backend.py": "47bd19dbe60b879a1196dfb8a4470cfcd87a0a61570e9a1422d35004a91af9de",
+    "refine.py": "faf165a2596d05222395fba411ca6d8b0f3a9e2366a8b2fc75739fda0a393a63",
+    "check_board.py": "cf89a924473633f90343d32a146fe65cb27be91ca432f96b9c2d95c982f1554f",
+    "models/g0_front_int8.rknn": "4b2ea3a680e0ef2e81c53a26f416c579117e652a1dbe2e2226fc9b9b926b3054",
+    "models/g0_back_int8.rknn": "bb9f18a20d5b6fbd0303919a21b7971f71ef6272b1d7b4964d9e25cd10d977c3",
+    "models/g0_decoder.onnx": "368e6ba1713d31064e63a500efa4926e04480fc56b8ecc35a8b6a485f81bc2a6",
+    "models/g0_front_fp16.rknn": "1f94fc53f7993643532fe1eabf2868d43ec94d2b6a482f4d2af73487f9ffca54",
+    "models/g0_back_fp16.rknn": "c3e4c0535ed6df443de918c918e38afb2a339378f1fdbc6b29db5bc177b355db",
+    "models/r0_bn_backbone_b1_fp16.rknn": "fef4299de056dde148a2c344445b35a4ed96789094ebaafde4553560d6fb91d0",
+    "models/r0_bn_head.onnx": "aa7cdf86b5dba495b593cbe5596e98529218002d8218ef38621128538dc40085",
+    "models/g0_front.onnx": "fc9451c7f7295020233899e8b71f7ba09d9f45be8ca640935f0025d6715abd6b",
+    "models/g0_back.onnx": "d3179a9e22d0ff82479e4f1de96b9eb1390f29b3343812797f562048b173d722",
+    "models/r0_bn_full.onnx": "a7b18a513630c622564f71aaf1ec2549a05593f6291b22ea99e1bc68c7b1b3fb",
+    "example/Clip_1_000102.jpg": "d07958666281c39958491066a2c717e90922d489eaf1956e10adf9ed3433dee4",
+    "example/Clip_1_000103.jpg": "4260744b07287d498a1801c9ec11a86a604c538fd18907e1f0f51d408757d295",
+    "models/g0_config.json": "efdab791e68fc90f35dcf63cde039600d8fbe8d99dcd35d0142079bad3625b0c",
+    "example_reference.json": "d65d27c2d022ea64369c2f0f6a4705168ada0fd51cc32e4507c3aa777b28e8cd",
+    "validation_metrics.json": "2cd4a360b10a75c79c46c6a5eb892a0ff788b11221bfc9bab3fb5a77ce4226ce"
+  },
+  "r0_matches_lateboth": {
+    "r0_bn_backbone_b1_fp16.rknn": true,
+    "r0_bn_head.onnx": true
+  }
+}

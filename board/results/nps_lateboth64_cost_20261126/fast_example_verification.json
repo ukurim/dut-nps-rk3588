@@ -1,0 +1,33 @@
+{
+  "example": {
+    "frames": 2,
+    "non_initial": 1,
+    "fast_hits": 1,
+    "mean_lsb": 0.00055419921875,
+    "max_lsb": 2,
+    "pixel_fraction_changed": 0.00052978515625,
+    "pixel_fraction_changed_by_more_than_one": 2.44140625e-05,
+    "rows": [
+      {
+        "frame": "Clip_1_000082.jpg",
+        "fast": false,
+        "affine_max_abs": 0.0,
+        "max_lsb": 0,
+        "sum_lsb": 0,
+        "different": 0,
+        "greater_1": 0,
+        "pixels": 409600
+      },
+      {
+        "frame": "Clip_1_000083.jpg",
+        "fast": true,
+        "affine_max_abs": 0.0,
+        "max_lsb": 2,
+        "sum_lsb": 227,
+        "different": 217,
+        "greater_1": 10,
+        "pixels": 409600
+      }
+    ]
+  }
+}

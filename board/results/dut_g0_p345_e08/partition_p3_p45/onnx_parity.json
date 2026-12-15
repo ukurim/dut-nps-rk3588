@@ -1,0 +1,61 @@
+{
+  "parts": [
+    [
+      "encode",
+      [
+        "residual"
+      ],
+      [
+        "motion_p3",
+        "motion_p4",
+        "motion_p5"
+      ]
+    ],
+    [
+      "head1",
+      [
+        "rgb_p3",
+        "motion_p3",
+        "active"
+      ],
+      [
+        "reg_p3",
+        "cls_p3"
+      ]
+    ],
+    [
+      "head2",
+      [
+        "rgb_p4",
+        "motion_p4",
+        "rgb_p5",
+        "motion_p5",
+        "active"
+      ],
+      [
+        "reg_p4",
+        "cls_p4",
+        "reg_p5",
+        "cls_p5"
+      ]
+    ]
+  ],
+  "max_abs": {
+    "0": {
+      "reg_p3": 0.0,
+      "cls_p3": 0.0,
+      "reg_p4": 0.0,
+      "cls_p4": 0.0,
+      "reg_p5": 0.0,
+      "cls_p5": 0.0
+    },
+    "1": {
+      "reg_p3": 0.0,
+      "cls_p3": 0.0,
+      "reg_p4": 0.0,
+      "cls_p4": 0.0,
+      "reg_p5": 0.0,
+      "cls_p5": 0.0
+    }
+  }
+}

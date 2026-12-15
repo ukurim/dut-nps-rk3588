@@ -1,0 +1,379 @@
+{
+  "model": "NPS phase-preserving P2-only late fusion, original 64-channel regression head, recorded NPS single-class detection",
+  "student_checkpoint": "D:\\mot\\association_research\\nps_detection_rk3588_20261126\\work\\phase_p2\\training\\extended\\best.pt",
+  "training_steps": 12000,
+  "r0": "fixed Late-Both fitted BN, FP16 backbone and CPU head in the board package",
+  "precision_default": "mixed",
+  "training": {
+    "trainable": "452 parameters of the residual encoder only",
+    "fit_clips": 24,
+    "fit_frames_with_nonzero_residual": 1125,
+    "crops": 6750,
+    "dev_frames": 192,
+    "selected_by": "internal train dev8 mAP50-95",
+    "dev": {
+      "images": 192,
+      "instances": 102,
+      "precision": 0.9346412107990988,
+      "recall": 0.8412029686438798,
+      "mAP50": 0.939642211010868,
+      "AP75": 0.6180188290782526,
+      "mAP50-95": 0.532125411488481
+    }
+  },
+  "fp32_val_lk1024": {
+    "frames": 1024,
+    "gt": 739,
+    "coarse": {
+      "phase_real": {
+        "images": 1024,
+        "instances": 739,
+        "precision": 0.9087892459239396,
+        "recall": 0.8565629228687416,
+        "mAP50": 0.9071753539909291,
+        "AP75": 0.1528722884830721,
+        "mAP50-95": 0.35512208873852175
+      },
+      "phase_zero": {
+        "images": 1024,
+        "instances": 739,
+        "precision": 0.8070348428542423,
+        "recall": 0.6508289224330344,
+        "mAP50": 0.7434517145831149,
+        "AP75": 0.07850752111037984,
+        "mAP50-95": 0.2520867376079234
+      },
+      "phase_shift": {
+        "images": 1024,
+        "instances": 739,
+        "precision": 0.15992637315865443,
+        "recall": 0.17050067658998647,
+        "mAP50": 0.08389443943315716,
+        "AP75": 0.004484978521408606,
+        "mAP50-95": 0.023398608200000837
+      },
+      "phase_lowpass": {
+        "images": 1024,
+        "instances": 739,
+        "precision": 0.7915491342519717,
+        "recall": 0.6628566669290972,
+        "mAP50": 0.7239938795836018,
+        "AP75": 0.04629030440385726,
+        "mAP50-95": 0.2286371578574132
+      }
+    },
+    "teacher": {
+      "full_real": {
+        "images": 1024,
+        "instances": 739,
+        "precision": 0.9130113973401182,
+        "recall": 0.9039242219215156,
+        "mAP50": 0.9441215636634642,
+        "AP75": 0.16575888018619006,
+        "mAP50-95": 0.3889581360954347
+      },
+      "p2_real": {
+        "images": 1024,
+        "instances": 739,
+        "precision": 0.9130113973401182,
+        "recall": 0.9039242219215156,
+        "mAP50": 0.9441305952551405,
+        "AP75": 0.1657829540334886,
+        "mAP50-95": 0.38881440396081385
+      },
+      "p2_zero": {
+        "images": 1024,
+        "instances": 739,
+        "precision": 0.8070348174717591,
+        "recall": 0.6508288165186237,
+        "mAP50": 0.7434517145831149,
+        "AP75": 0.07850752111037984,
+        "mAP50-95": 0.2520867376079234
+      },
+      "p2_shift": {
+        "images": 1024,
+        "instances": 739,
+        "precision": 0.14406745593412693,
+        "recall": 0.16238159675236807,
+        "mAP50": 0.060777767535966726,
+        "AP75": 0.0026940453720440535,
+        "mAP50-95": 0.017058173804564983
+      }
+    },
+    "refined": {
+      "phase": {
+        "images": 1024,
+        "instances": 739,
+        "precision": 0.9284106952070351,
+        "recall": 0.8774407310663818,
+        "mAP50": 0.9395238722661094,
+        "AP75": 0.3796881536226785,
+        "mAP50-95": 0.46742322160561695
+      },
+      "teacher_p2": {
+        "images": 1024,
+        "instances": 739,
+        "precision": 0.9215635501167785,
+        "recall": 0.9133964817320703,
+        "mAP50": 0.9580317863646199,
+        "AP75": 0.36783275486511385,
+        "mAP50-95": 0.4711384677936851
+      },
+      "full_late_both_same_bn": {
+        "images": 1024,
+        "instances": 739,
+        "precision": 0.9215635501167785,
+        "recall": 0.9133964817320703,
+        "mAP50": 0.9579992227364134,
+        "AP75": 0.3707097379759893,
+        "mAP50-95": 0.47186320649038993
+      }
+    },
+    "motion_gain_pp": 10.303535113059837,
+    "teacher_gain_pp": 13.672766635289047,
+    "motion_gain_fraction": 0.7535808507450633,
+    "histogram_equal": true,
+    "negative_control": "Circular shift by half resized-content height and width, exact per-frame residual histogram and padding retained",
+    "lowpass": "Bilinear residual640 to160 to640, align_corners=False, same student weights"
+  },
+  "simulator_lk128": {
+    "mixed": {
+      "frames": 128,
+      "gt": 91,
+      "coarse": {
+        "real": {
+          "images": 128,
+          "instances": 91,
+          "precision": 0.9152661389260178,
+          "recall": 0.830928322653811,
+          "mAP50": 0.8746524132530116,
+          "AP75": 0.18073627936006886,
+          "mAP50-95": 0.3479169583724706
+        },
+        "zero": {
+          "images": 128,
+          "instances": 91,
+          "precision": 0.8631147995217844,
+          "recall": 0.6923076923076923,
+          "mAP50": 0.7735444488371919,
+          "AP75": 0.0725481254720763,
+          "mAP50-95": 0.2626114775806626
+        }
+      },
+      "refined": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9636797958666451,
+        "recall": 0.8747424566607561,
+        "mAP50": 0.9355796045418274,
+        "AP75": 0.3792212191570465,
+        "mAP50-95": 0.4736948050151432
+      },
+      "refinement_fp32_on_simulated_g0": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9636797958666451,
+        "recall": 0.8747424566607561,
+        "mAP50": 0.9355796045418274,
+        "AP75": 0.3792212191570465,
+        "mAP50-95": 0.4736948050151432
+      },
+      "ap_candidates": 608,
+      "published_candidates": 84,
+      "publication_threshold": 0.23267723619937897,
+      "publication_max_abs": 0.0
+    },
+    "int8": {
+      "frames": 128,
+      "gt": 91,
+      "coarse": {
+        "real": {
+          "images": 128,
+          "instances": 91,
+          "precision": 0.9168291830239781,
+          "recall": 0.8479754580709641,
+          "mAP50": 0.8976036446078008,
+          "AP75": 0.1370536632354986,
+          "mAP50-95": 0.33600439899582313
+        },
+        "zero": {
+          "images": 128,
+          "instances": 91,
+          "precision": 0.8311965052329673,
+          "recall": 0.6703296703296703,
+          "mAP50": 0.7258387579723696,
+          "AP75": 0.07807306745206055,
+          "mAP50-95": 0.24005456267536984
+        }
+      },
+      "refined": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9405922735885558,
+        "recall": 0.8699534800489861,
+        "mAP50": 0.9228557203717793,
+        "AP75": 0.3129799852094639,
+        "mAP50-95": 0.4632691842396294
+      },
+      "refinement_fp32_on_simulated_g0": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9405922735885558,
+        "recall": 0.8699534800489861,
+        "mAP50": 0.9228557203717793,
+        "AP75": 0.3129799852094639,
+        "mAP50-95": 0.4632691842396294
+      },
+      "ap_candidates": 1065,
+      "published_candidates": 82,
+      "publication_threshold": 0.23267723619937897,
+      "publication_max_abs": 0.0
+    }
+  },
+  "matched_teacher_mixed_lk128": {
+    "coarse_real_zero": {
+      "real": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9342308527405048,
+        "recall": 0.8901098901098901,
+        "mAP50": 0.941300694733255,
+        "AP75": 0.19786400178760682,
+        "mAP50-95": 0.400620611342504
+      },
+      "zero": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.8631147995217844,
+        "recall": 0.6923076923076923,
+        "mAP50": 0.7735444488371919,
+        "AP75": 0.0725481254720763,
+        "mAP50-95": 0.2626114775806626
+      }
+    },
+    "refined": {
+      "images": 128,
+      "instances": 91,
+      "precision": 0.9342308527405048,
+      "recall": 0.8901098901098901,
+      "mAP50": 0.9527254508200497,
+      "AP75": 0.3786120354113496,
+      "mAP50-95": 0.4808135988389168
+    },
+    "frames": 128,
+    "candidates": 655,
+    "publication_max_abs": 0.0
+  },
+  "g0_estimated_cycles": {
+    "front_int8": 5500205,
+    "back_fp16": 6017201,
+    "back_int8": 4966400
+  },
+  "timing": "RK3588 toolkit compiler estimates only. End-to-end board latency has not been measured.",
+  "board_latency_ms": null,
+  "test_access": false,
+  "hybrid_boxes_scores_lk128_mixed": {
+    "p2_teacher": {
+      "boxes_zero_scores_zero": 0.2626114775806626,
+      "boxes_real_scores_zero": 0.3545628206609622,
+      "boxes_zero_scores_real": 0.2856388040886973,
+      "boxes_real_scores_real": 0.400620611342504
+    },
+    "student": {
+      "boxes_zero_scores_zero": 0.2626114775806626,
+      "boxes_real_scores_zero": 0.3082487058488779,
+      "boxes_zero_scores_real": 0.28227824762743164,
+      "boxes_real_scores_real": 0.3479169583724706
+    }
+  },
+  "fp32_native_nms_lk128": {
+    "completed": true,
+    "checkpoint": "D:\\mot\\association_research\\nps_detection_rk3588_20261126\\work\\phase_p2\\training\\extended\\best.pt",
+    "threads": 2,
+    "batch": 4,
+    "precision": "FP32 PyTorch G0 and FP32 ONNX BN R0",
+    "shared_rgb_front": true,
+    "input_cache": "D:\\mot\\association_research\\nps_detection_rk3588_20261126\\work\\evaluation\\subset_lk_inputs.npy",
+    "template_source": "D:\\mot\\association_research\\nps_detection_rk3588_20261126\\work\\restore64\\yolo_late\\real_coarse.jsonl.gz",
+    "nms": {
+      "conf": 0.001,
+      "iou": 0.7,
+      "max_det": 300
+    },
+    "r0_budget": 32,
+    "fixed_weight_comparison_only": true,
+    "zero_student_teacher_max_abs": 0.0,
+    "images": 128,
+    "coarse": {
+      "student_real": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9038743063119126,
+        "recall": 0.8266643730860638,
+        "mAP50": 0.8768895902912123,
+        "AP75": 0.13443365458825174,
+        "mAP50-95": 0.3500575432315539
+      },
+      "student_zero": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.8301658740548035,
+        "recall": 0.6983353296438797,
+        "mAP50": 0.7893788006193512,
+        "AP75": 0.0645210914863856,
+        "mAP50-95": 0.257695248150646
+      },
+      "teacher_real": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9287856348923716,
+        "recall": 0.8901098901098901,
+        "mAP50": 0.9368517207196182,
+        "AP75": 0.21163421924668058,
+        "mAP50-95": 0.40788463623168686
+      },
+      "teacher_zero": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.8301658740548035,
+        "recall": 0.6983353296438797,
+        "mAP50": 0.7893788006193512,
+        "AP75": 0.0645210914863856,
+        "mAP50-95": 0.257695248150646
+      }
+    },
+    "refined": {
+      "student": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.951846601794469,
+        "recall": 0.8688860101951592,
+        "mAP50": 0.9360512043170112,
+        "AP75": 0.3493029258163876,
+        "mAP50-95": 0.468993940986591
+      },
+      "teacher": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9287856348923716,
+        "recall": 0.8901098901098901,
+        "mAP50": 0.9489576272866381,
+        "AP75": 0.38162539151146696,
+        "mAP50-95": 0.47825130812456235
+      }
+    },
+    "refinement": {
+      "student": {
+        "seconds": 1.8602205000006506,
+        "candidates": 648
+      },
+      "teacher": {
+        "seconds": 1.9818059000008361,
+        "candidates": 692
+      }
+    },
+    "g0_inference_seconds": 21.87560189999931,
+    "seconds": 40.76246199999878,
+    "test_access": false
+  }
+}

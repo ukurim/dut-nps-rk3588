@@ -1,0 +1,11 @@
+{
+  "frame": "Clip_1_000103.jpg",
+  "boxes": 1,
+  "differences": [
+    {
+      "max_native_px": 0.0584716796875,
+      "score_abs": 0.0022174715995788574
+    }
+  ],
+  "passed": true
+}

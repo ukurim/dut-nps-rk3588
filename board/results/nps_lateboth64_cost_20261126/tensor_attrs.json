@@ -1,0 +1,1535 @@
+{
+  "g0_front_int8": {
+    "inputs": [
+      {
+        "1": {
+          "name": "image",
+          "index": 0,
+          "shape": [
+            1,
+            640,
+            640,
+            3
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.003921568859368563,
+          "zp": -128,
+          "qnt_type": 2,
+          "size": 1228800,
+          "size_with_stride": 1228800,
+          "w_stride": 640,
+          "h_stride": 0,
+          "n_elems": 1228800
+        },
+        "8": {
+          "name": "image",
+          "index": 0,
+          "shape": [
+            1,
+            640,
+            640,
+            3
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.003921568859368563,
+          "zp": -128,
+          "qnt_type": 2,
+          "size": 1228800,
+          "size_with_stride": 1228800,
+          "w_stride": 640,
+          "h_stride": 0,
+          "n_elems": 1228800
+        },
+        "10": {
+          "name": "image",
+          "index": 0,
+          "shape": [
+            1,
+            640,
+            640,
+            3
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.003921568859368563,
+          "zp": -128,
+          "qnt_type": 2,
+          "size": 1228800,
+          "size_with_stride": 1228800,
+          "w_stride": 640,
+          "h_stride": 0,
+          "n_elems": 1228800
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "2": {
+          "name": "p2_feature",
+          "index": 0,
+          "shape": [
+            1,
+            24,
+            160,
+            160
+          ],
+          "fmt": 0,
+          "type": 2,
+          "scale": 0.08260498940944672,
+          "zp": -125,
+          "qnt_type": 2,
+          "size": 614400,
+          "size_with_stride": 819200,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 614400
+        },
+        "9": {
+          "name": "p2_feature",
+          "index": 0,
+          "shape": [
+            1,
+            2,
+            160,
+            160,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.08260498940944672,
+          "zp": -125,
+          "qnt_type": 2,
+          "size": 3276800,
+          "size_with_stride": 3276800,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 819200
+        },
+        "11": {
+          "name": "p2_feature",
+          "index": 0,
+          "shape": [
+            1,
+            160,
+            160,
+            24
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.08260498940944672,
+          "zp": -125,
+          "qnt_type": 2,
+          "size": 614400,
+          "size_with_stride": 614400,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 614400
+        }
+      },
+      {
+        "2": {
+          "name": "p3_feature",
+          "index": 1,
+          "shape": [
+            1,
+            64,
+            80,
+            80
+          ],
+          "fmt": 0,
+          "type": 2,
+          "scale": 0.02960910089313984,
+          "zp": -119,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "9": {
+          "name": "p3_feature",
+          "index": 1,
+          "shape": [
+            1,
+            4,
+            80,
+            80,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.02960910089313984,
+          "zp": -119,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "11": {
+          "name": "p3_feature",
+          "index": 1,
+          "shape": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.02960910089313984,
+          "zp": -119,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 409600
+        }
+      },
+      {
+        "2": {
+          "name": "p4_feature",
+          "index": 2,
+          "shape": [
+            1,
+            128,
+            40,
+            40
+          ],
+          "fmt": 0,
+          "type": 2,
+          "scale": 0.04759826138615608,
+          "zp": -122,
+          "qnt_type": 2,
+          "size": 204800,
+          "size_with_stride": 245760,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 204800
+        },
+        "9": {
+          "name": "p4_feature",
+          "index": 2,
+          "shape": [
+            1,
+            8,
+            40,
+            40,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.04759826138615608,
+          "zp": -122,
+          "qnt_type": 2,
+          "size": 204800,
+          "size_with_stride": 204800,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 204800
+        },
+        "11": {
+          "name": "p4_feature",
+          "index": 2,
+          "shape": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.04759826138615608,
+          "zp": -122,
+          "qnt_type": 2,
+          "size": 204800,
+          "size_with_stride": 204800,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 204800
+        }
+      }
+    ]
+  },
+  "g0_back_fp16": {
+    "inputs": [
+      {
+        "1": {
+          "name": "p2_feature",
+          "index": 0,
+          "shape": [
+            1,
+            160,
+            160,
+            24
+          ],
+          "fmt": 1,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 1228800,
+          "size_with_stride": 1228800,
+          "w_stride": 160,
+          "h_stride": 0,
+          "n_elems": 614400
+        },
+        "8": {
+          "name": "p2_feature",
+          "index": 0,
+          "shape": [
+            1,
+            3,
+            160,
+            160,
+            8
+          ],
+          "fmt": 2,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 1228800,
+          "size_with_stride": 1228800,
+          "w_stride": 160,
+          "h_stride": 0,
+          "n_elems": 614400
+        },
+        "10": {
+          "name": "p2_feature",
+          "index": 0,
+          "shape": [
+            1,
+            3,
+            160,
+            160,
+            8
+          ],
+          "fmt": 2,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 1228800,
+          "size_with_stride": 1228800,
+          "w_stride": 160,
+          "h_stride": 0,
+          "n_elems": 614400
+        }
+      },
+      {
+        "1": {
+          "name": "p3_feature",
+          "index": 1,
+          "shape": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fmt": 1,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 80,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "8": {
+          "name": "p3_feature",
+          "index": 1,
+          "shape": [
+            1,
+            8,
+            80,
+            80,
+            8
+          ],
+          "fmt": 2,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 80,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "10": {
+          "name": "p3_feature",
+          "index": 1,
+          "shape": [
+            1,
+            8,
+            80,
+            80,
+            8
+          ],
+          "fmt": 2,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 80,
+          "h_stride": 0,
+          "n_elems": 409600
+        }
+      },
+      {
+        "1": {
+          "name": "p4_feature",
+          "index": 2,
+          "shape": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fmt": 1,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 40,
+          "h_stride": 0,
+          "n_elems": 204800
+        },
+        "8": {
+          "name": "p4_feature",
+          "index": 2,
+          "shape": [
+            1,
+            16,
+            40,
+            40,
+            8
+          ],
+          "fmt": 2,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 40,
+          "h_stride": 0,
+          "n_elems": 204800
+        },
+        "10": {
+          "name": "p4_feature",
+          "index": 2,
+          "shape": [
+            1,
+            16,
+            40,
+            40,
+            8
+          ],
+          "fmt": 2,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 40,
+          "h_stride": 0,
+          "n_elems": 204800
+        }
+      },
+      {
+        "1": {
+          "name": "residual",
+          "index": 3,
+          "shape": [
+            1,
+            640,
+            640,
+            1
+          ],
+          "fmt": 1,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 640,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "8": {
+          "name": "residual",
+          "index": 3,
+          "shape": [
+            1,
+            640,
+            640,
+            1
+          ],
+          "fmt": 1,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 640,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "10": {
+          "name": "residual",
+          "index": 3,
+          "shape": [
+            1,
+            640,
+            640,
+            1
+          ],
+          "fmt": 1,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 640,
+          "h_stride": 0,
+          "n_elems": 409600
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "2": {
+          "name": "reg_p2",
+          "index": 0,
+          "shape": [
+            1,
+            64,
+            160,
+            160
+          ],
+          "fmt": 0,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 3276800,
+          "size_with_stride": 3276800,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 1638400
+        },
+        "9": {
+          "name": "reg_p2",
+          "index": 0,
+          "shape": [
+            1,
+            8,
+            160,
+            160,
+            8
+          ],
+          "fmt": 2,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 3276800,
+          "size_with_stride": 3276800,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 1638400
+        },
+        "11": {
+          "name": "reg_p2",
+          "index": 0,
+          "shape": [
+            1,
+            160,
+            160,
+            64
+          ],
+          "fmt": 1,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 3276800,
+          "size_with_stride": 3276800,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 1638400
+        }
+      },
+      {
+        "2": {
+          "name": "cls_p2",
+          "index": 1,
+          "shape": [
+            1,
+            1,
+            160,
+            160
+          ],
+          "fmt": 0,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 51200,
+          "size_with_stride": 409600,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 25600
+        },
+        "9": {
+          "name": "cls_p2",
+          "index": 1,
+          "shape": [
+            1,
+            2,
+            160,
+            160,
+            8
+          ],
+          "fmt": 2,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "11": {
+          "name": "cls_p2",
+          "index": 1,
+          "shape": [
+            1,
+            160,
+            160,
+            1
+          ],
+          "fmt": 1,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 51200,
+          "size_with_stride": 51200,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 25600
+        }
+      },
+      {
+        "2": {
+          "name": "reg_p3",
+          "index": 2,
+          "shape": [
+            1,
+            64,
+            80,
+            80
+          ],
+          "fmt": 0,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "9": {
+          "name": "reg_p3",
+          "index": 2,
+          "shape": [
+            1,
+            8,
+            80,
+            80,
+            8
+          ],
+          "fmt": 2,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "11": {
+          "name": "reg_p3",
+          "index": 2,
+          "shape": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fmt": 1,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 409600
+        }
+      },
+      {
+        "2": {
+          "name": "cls_p3",
+          "index": 3,
+          "shape": [
+            1,
+            1,
+            80,
+            80
+          ],
+          "fmt": 0,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 12800,
+          "size_with_stride": 102400,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 6400
+        },
+        "9": {
+          "name": "cls_p3",
+          "index": 3,
+          "shape": [
+            1,
+            2,
+            80,
+            80,
+            8
+          ],
+          "fmt": 2,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 204800,
+          "size_with_stride": 204800,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 102400
+        },
+        "11": {
+          "name": "cls_p3",
+          "index": 3,
+          "shape": [
+            1,
+            80,
+            80,
+            1
+          ],
+          "fmt": 1,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 12800,
+          "size_with_stride": 12800,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 6400
+        }
+      },
+      {
+        "2": {
+          "name": "reg_p4",
+          "index": 4,
+          "shape": [
+            1,
+            64,
+            40,
+            40
+          ],
+          "fmt": 0,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 204800,
+          "size_with_stride": 204800,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 102400
+        },
+        "9": {
+          "name": "reg_p4",
+          "index": 4,
+          "shape": [
+            1,
+            8,
+            40,
+            40,
+            8
+          ],
+          "fmt": 2,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 204800,
+          "size_with_stride": 204800,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 102400
+        },
+        "11": {
+          "name": "reg_p4",
+          "index": 4,
+          "shape": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fmt": 1,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 204800,
+          "size_with_stride": 204800,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 102400
+        }
+      },
+      {
+        "2": {
+          "name": "cls_p4",
+          "index": 5,
+          "shape": [
+            1,
+            1,
+            40,
+            40
+          ],
+          "fmt": 0,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 3200,
+          "size_with_stride": 25600,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 1600
+        },
+        "9": {
+          "name": "cls_p4",
+          "index": 5,
+          "shape": [
+            1,
+            2,
+            40,
+            40,
+            8
+          ],
+          "fmt": 2,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 51200,
+          "size_with_stride": 51200,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 25600
+        },
+        "11": {
+          "name": "cls_p4",
+          "index": 5,
+          "shape": [
+            1,
+            40,
+            40,
+            1
+          ],
+          "fmt": 1,
+          "type": 1,
+          "scale": 1.0,
+          "zp": 0,
+          "qnt_type": 2,
+          "size": 3200,
+          "size_with_stride": 3200,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 1600
+        }
+      }
+    ]
+  },
+  "g0_back_int8": {
+    "inputs": [
+      {
+        "1": {
+          "name": "p2_feature",
+          "index": 0,
+          "shape": [
+            1,
+            160,
+            160,
+            24
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.08260499686002731,
+          "zp": -125,
+          "qnt_type": 2,
+          "size": 614400,
+          "size_with_stride": 614400,
+          "w_stride": 160,
+          "h_stride": 0,
+          "n_elems": 614400
+        },
+        "8": {
+          "name": "p2_feature",
+          "index": 0,
+          "shape": [
+            1,
+            2,
+            160,
+            160,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.08260499686002731,
+          "zp": -125,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 160,
+          "h_stride": 0,
+          "n_elems": 819200
+        },
+        "10": {
+          "name": "p2_feature",
+          "index": 0,
+          "shape": [
+            1,
+            2,
+            160,
+            160,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.08260499686002731,
+          "zp": -125,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 160,
+          "h_stride": 0,
+          "n_elems": 819200
+        }
+      },
+      {
+        "1": {
+          "name": "p3_feature",
+          "index": 1,
+          "shape": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.029609104618430138,
+          "zp": -119,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 80,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "8": {
+          "name": "p3_feature",
+          "index": 1,
+          "shape": [
+            1,
+            4,
+            80,
+            80,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.029609104618430138,
+          "zp": -119,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 80,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "10": {
+          "name": "p3_feature",
+          "index": 1,
+          "shape": [
+            1,
+            4,
+            80,
+            80,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.029609104618430138,
+          "zp": -119,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 80,
+          "h_stride": 0,
+          "n_elems": 409600
+        }
+      },
+      {
+        "1": {
+          "name": "p4_feature",
+          "index": 2,
+          "shape": [
+            1,
+            40,
+            40,
+            128
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.04759826138615608,
+          "zp": -122,
+          "qnt_type": 2,
+          "size": 204800,
+          "size_with_stride": 204800,
+          "w_stride": 40,
+          "h_stride": 0,
+          "n_elems": 204800
+        },
+        "8": {
+          "name": "p4_feature",
+          "index": 2,
+          "shape": [
+            1,
+            8,
+            40,
+            40,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.04759826138615608,
+          "zp": -122,
+          "qnt_type": 2,
+          "size": 204800,
+          "size_with_stride": 204800,
+          "w_stride": 40,
+          "h_stride": 0,
+          "n_elems": 204800
+        },
+        "10": {
+          "name": "p4_feature",
+          "index": 2,
+          "shape": [
+            1,
+            8,
+            40,
+            40,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.04759826138615608,
+          "zp": -122,
+          "qnt_type": 2,
+          "size": 204800,
+          "size_with_stride": 204800,
+          "w_stride": 40,
+          "h_stride": 0,
+          "n_elems": 204800
+        }
+      },
+      {
+        "1": {
+          "name": "residual",
+          "index": 3,
+          "shape": [
+            1,
+            640,
+            640,
+            1
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.0028296809177845716,
+          "zp": -128,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 640,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "8": {
+          "name": "residual",
+          "index": 3,
+          "shape": [
+            1,
+            640,
+            640,
+            1
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.0028296809177845716,
+          "zp": -128,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 640,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "10": {
+          "name": "residual",
+          "index": 3,
+          "shape": [
+            1,
+            640,
+            640,
+            1
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.0028296809177845716,
+          "zp": -128,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 640,
+          "h_stride": 0,
+          "n_elems": 409600
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "2": {
+          "name": "reg_p2",
+          "index": 0,
+          "shape": [
+            1,
+            64,
+            160,
+            160
+          ],
+          "fmt": 0,
+          "type": 2,
+          "scale": 0.5446358919143677,
+          "zp": 30,
+          "qnt_type": 2,
+          "size": 1638400,
+          "size_with_stride": 1638400,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 1638400
+        },
+        "9": {
+          "name": "reg_p2",
+          "index": 0,
+          "shape": [
+            1,
+            4,
+            160,
+            160,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.5446358919143677,
+          "zp": 30,
+          "qnt_type": 2,
+          "size": 1638400,
+          "size_with_stride": 1638400,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 1638400
+        },
+        "11": {
+          "name": "reg_p2",
+          "index": 0,
+          "shape": [
+            1,
+            160,
+            160,
+            64
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.5446358919143677,
+          "zp": 30,
+          "qnt_type": 2,
+          "size": 1638400,
+          "size_with_stride": 1638400,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 1638400
+        }
+      },
+      {
+        "2": {
+          "name": "cls_p2",
+          "index": 1,
+          "shape": [
+            1,
+            1,
+            160,
+            160
+          ],
+          "fmt": 0,
+          "type": 2,
+          "scale": 0.17341168224811554,
+          "zp": 118,
+          "qnt_type": 2,
+          "size": 25600,
+          "size_with_stride": 409600,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 25600
+        },
+        "9": {
+          "name": "cls_p2",
+          "index": 1,
+          "shape": [
+            1,
+            2,
+            160,
+            160,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.17341168224811554,
+          "zp": 118,
+          "qnt_type": 2,
+          "size": 819200,
+          "size_with_stride": 819200,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 819200
+        },
+        "11": {
+          "name": "cls_p2",
+          "index": 1,
+          "shape": [
+            1,
+            160,
+            160,
+            1
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.17341168224811554,
+          "zp": 118,
+          "qnt_type": 2,
+          "size": 25600,
+          "size_with_stride": 25600,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 25600
+        }
+      },
+      {
+        "2": {
+          "name": "reg_p3",
+          "index": 2,
+          "shape": [
+            1,
+            64,
+            80,
+            80
+          ],
+          "fmt": 0,
+          "type": 2,
+          "scale": 0.07020176947116852,
+          "zp": -50,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "9": {
+          "name": "reg_p3",
+          "index": 2,
+          "shape": [
+            1,
+            4,
+            80,
+            80,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.07020176947116852,
+          "zp": -50,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 409600
+        },
+        "11": {
+          "name": "reg_p3",
+          "index": 2,
+          "shape": [
+            1,
+            80,
+            80,
+            64
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.07020176947116852,
+          "zp": -50,
+          "qnt_type": 2,
+          "size": 409600,
+          "size_with_stride": 409600,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 409600
+        }
+      },
+      {
+        "2": {
+          "name": "cls_p3",
+          "index": 3,
+          "shape": [
+            1,
+            1,
+            80,
+            80
+          ],
+          "fmt": 0,
+          "type": 2,
+          "scale": 0.10052622109651566,
+          "zp": 127,
+          "qnt_type": 2,
+          "size": 6400,
+          "size_with_stride": 102400,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 6400
+        },
+        "9": {
+          "name": "cls_p3",
+          "index": 3,
+          "shape": [
+            1,
+            2,
+            80,
+            80,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.10052622109651566,
+          "zp": 127,
+          "qnt_type": 2,
+          "size": 204800,
+          "size_with_stride": 204800,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 204800
+        },
+        "11": {
+          "name": "cls_p3",
+          "index": 3,
+          "shape": [
+            1,
+            80,
+            80,
+            1
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.10052622109651566,
+          "zp": 127,
+          "qnt_type": 2,
+          "size": 6400,
+          "size_with_stride": 6400,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 6400
+        }
+      },
+      {
+        "2": {
+          "name": "reg_p4",
+          "index": 4,
+          "shape": [
+            1,
+            64,
+            40,
+            40
+          ],
+          "fmt": 0,
+          "type": 2,
+          "scale": 0.08097341656684875,
+          "zp": -71,
+          "qnt_type": 2,
+          "size": 102400,
+          "size_with_stride": 122880,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 102400
+        },
+        "9": {
+          "name": "reg_p4",
+          "index": 4,
+          "shape": [
+            1,
+            4,
+            40,
+            40,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.08097341656684875,
+          "zp": -71,
+          "qnt_type": 2,
+          "size": 102400,
+          "size_with_stride": 102400,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 102400
+        },
+        "11": {
+          "name": "reg_p4",
+          "index": 4,
+          "shape": [
+            1,
+            40,
+            40,
+            64
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.08097341656684875,
+          "zp": -71,
+          "qnt_type": 2,
+          "size": 102400,
+          "size_with_stride": 102400,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 102400
+        }
+      },
+      {
+        "2": {
+          "name": "cls_p4",
+          "index": 5,
+          "shape": [
+            1,
+            1,
+            40,
+            40
+          ],
+          "fmt": 0,
+          "type": 2,
+          "scale": 0.07407528162002563,
+          "zp": 127,
+          "qnt_type": 2,
+          "size": 1600,
+          "size_with_stride": 30720,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 1600
+        },
+        "9": {
+          "name": "cls_p4",
+          "index": 5,
+          "shape": [
+            1,
+            2,
+            40,
+            40,
+            16
+          ],
+          "fmt": 2,
+          "type": 2,
+          "scale": 0.07407528162002563,
+          "zp": 127,
+          "qnt_type": 2,
+          "size": 51200,
+          "size_with_stride": 51200,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 51200
+        },
+        "11": {
+          "name": "cls_p4",
+          "index": 5,
+          "shape": [
+            1,
+            40,
+            40,
+            1
+          ],
+          "fmt": 1,
+          "type": 2,
+          "scale": 0.07407528162002563,
+          "zp": 127,
+          "qnt_type": 2,
+          "size": 1600,
+          "size_with_stride": 1600,
+          "w_stride": 0,
+          "h_stride": 0,
+          "n_elems": 1600
+        }
+      }
+    ]
+  }
+}

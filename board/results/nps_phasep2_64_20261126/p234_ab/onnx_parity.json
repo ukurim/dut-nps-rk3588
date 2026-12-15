@@ -1,0 +1,53 @@
+{
+  "consumers": [
+    "/fusion/Mul",
+    "/fusion/Mul_2",
+    "/fusion/Mul_4"
+  ],
+  "checks": [
+    {
+      "case": "empty",
+      "differences": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "last_lsb",
+      "differences": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "sparse",
+      "differences": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "dense",
+      "differences": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

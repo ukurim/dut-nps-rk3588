@@ -1,0 +1,39 @@
+{
+  "expected_per_arm": 360,
+  "published": {
+    "cv4": 360,
+    "cv2": 360,
+    "cv1": 360
+  },
+  "dropped": {
+    "cv4": 0,
+    "cv2": 0,
+    "cv1": 0
+  },
+  "differences": {
+    "cv4": {
+      "affine_hex": 0,
+      "plane_sha256": 0,
+      "head_sha256": 0,
+      "coarse_boxes": 0,
+      "detections": 0,
+      "r0_boxes": 0
+    },
+    "cv2": {
+      "affine_hex": 0,
+      "plane_sha256": 0,
+      "head_sha256": 0,
+      "coarse_boxes": 0,
+      "detections": 0,
+      "r0_boxes": 0
+    },
+    "cv1": {
+      "affine_hex": 0,
+      "plane_sha256": 0,
+      "head_sha256": 0,
+      "coarse_boxes": 0,
+      "detections": 0,
+      "r0_boxes": 0
+    }
+  }
+}

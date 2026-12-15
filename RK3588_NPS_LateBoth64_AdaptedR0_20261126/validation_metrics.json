@@ -1,0 +1,179 @@
+{
+  "model": "NPS Late-Both E33 EMA, 64-channel regression tower, with deployment BN R0 fitted on its LK proposals",
+  "default_g0_precision": "mixed (front INT8, back FP16)",
+  "r0": "FP16 BN backbone, CPU FP32 ROIAlign and MLP",
+  "checkpoint": "teacher_only_1024",
+  "r0_selection": "NPS train-internal 8-clip refine_dev; no external val selection of v2 checkpoints",
+  "fp32_validation": {
+    "lk128": {
+      "method": "Adjacent LK, square 640",
+      "candidates": 721,
+      "coarse": {
+        "images": 128,
+        "instances": 91,
+        "mAP50": 0.9368517207196182,
+        "AP75": 0.21159725009049657,
+        "mAP50-95": 0.40815230251469037
+      },
+      "original_gn": {
+        "images": 128,
+        "instances": 91,
+        "mAP50": 0.9489576272866381,
+        "AP75": 0.3373577401686504,
+        "mAP50-95": 0.48486225114343756
+      },
+      "previous_bn": {
+        "images": 128,
+        "instances": 91,
+        "mAP50": 0.9489576272866381,
+        "AP75": 0.2820686269864255,
+        "mAP50-95": 0.46083787626315315
+      },
+      "adapted_bn": {
+        "images": 128,
+        "instances": 91,
+        "mAP50": 0.9489576272866381,
+        "AP75": 0.3847223603620804,
+        "mAP50-95": 0.4797122915480087
+      }
+    },
+    "lk1024": {
+      "method": "Adjacent LK, square 640",
+      "candidates": 5348,
+      "coarse": {
+        "images": 1024,
+        "instances": 739,
+        "mAP50": 0.9441215636634642,
+        "AP75": 0.16575888018619006,
+        "mAP50-95": 0.3889581360954347
+      },
+      "original_gn": {
+        "images": 1024,
+        "instances": 739,
+        "mAP50": 0.95700341628375,
+        "AP75": 0.3590240680881748,
+        "mAP50-95": 0.46935980980105185
+      },
+      "previous_bn": {
+        "images": 1024,
+        "instances": 739,
+        "mAP50": 0.9570340817413676,
+        "AP75": 0.35238772671910185,
+        "mAP50-95": 0.4665093342248568
+      },
+      "adapted_bn": {
+        "images": 1024,
+        "instances": 739,
+        "mAP50": 0.9579992227364134,
+        "AP75": 0.3707097379759893,
+        "mAP50-95": 0.47186320649038993
+      }
+    },
+    "historical_full": {
+      "method": "Cached historical SIFT/rect Late-Both G0 predictions mapped to square 640",
+      "candidates": 44313,
+      "coarse": {
+        "images": 11617,
+        "instances": 8572,
+        "mAP50": 0.9440289094470903,
+        "AP75": 0.20804974596597453,
+        "mAP50-95": 0.39968237860993344
+      },
+      "original_gn": {
+        "images": 11617,
+        "instances": 8572,
+        "mAP50": 0.957355484573092,
+        "AP75": 0.35165656101435616,
+        "mAP50-95": 0.4687029805641453
+      },
+      "previous_bn": {
+        "images": 11617,
+        "instances": 8572,
+        "mAP50": 0.9576164803416641,
+        "AP75": 0.3395775241288745,
+        "mAP50-95": 0.4660747691165222
+      },
+      "adapted_bn": {
+        "images": 11617,
+        "instances": 8572,
+        "mAP50": 0.9575583581040825,
+        "AP75": 0.35856007076063223,
+        "mAP50-95": 0.47379244706083207
+      }
+    }
+  },
+  "rk3588_host_simulator_lk128": {
+    "int8": {
+      "frames": 128,
+      "candidates": 734,
+      "publication_max_abs": 0.0,
+      "g0_coarse": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.8774262497165441,
+        "recall": 0.8653189412882307,
+        "mAP50": 0.9016979714165423,
+        "AP75": 0.17214240332313735,
+        "mAP50-95": 0.3584141729676628
+      },
+      "refined": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9292201140935085,
+        "recall": 0.8901098901098901,
+        "mAP50": 0.9495688272622869,
+        "AP75": 0.3561775155885678,
+        "mAP50-95": 0.4816883965889368
+      }
+    },
+    "mixed": {
+      "frames": 128,
+      "candidates": 685,
+      "publication_max_abs": 0.0,
+      "g0_coarse": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9342308527405048,
+        "recall": 0.8901098901098901,
+        "mAP50": 0.941300694733255,
+        "AP75": 0.19786400178760682,
+        "mAP50-95": 0.401235385809714
+      },
+      "refined": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9342308527405048,
+        "recall": 0.8901098901098901,
+        "mAP50": 0.9527254508200497,
+        "AP75": 0.38150347061154655,
+        "mAP50-95": 0.48226751648834754
+      }
+    },
+    "fp16": {
+      "frames": 128,
+      "candidates": 726,
+      "publication_max_abs": 0.0,
+      "g0_coarse": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9287831905563427,
+        "recall": 0.8901098901098901,
+        "mAP50": 0.9368868372027233,
+        "AP75": 0.2116462771076978,
+        "mAP50-95": 0.40711439249282944
+      },
+      "refined": {
+        "images": 128,
+        "instances": 91,
+        "precision": 0.9287831905563427,
+        "recall": 0.8901098901098901,
+        "mAP50": 0.9489620392172952,
+        "AP75": 0.3847359609768072,
+        "mAP50-95": 0.47864201984820126
+      }
+    }
+  },
+  "r0_simulator_raw_max_abs": 0.0011410191655158997,
+  "board_latency_ms": null,
+  "test_access": false
+}

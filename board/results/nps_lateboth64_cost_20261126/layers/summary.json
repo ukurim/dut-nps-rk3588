@@ -1,0 +1,35 @@
+{
+  "current": {
+    "profiled_group_ms": {
+      "other": 3.5286,
+      "fusion": 0.9248
+    },
+    "ordinary_run_ms": 4.8852919,
+    "ordinary_n": 10,
+    "clock_hz": [
+      1000000000
+    ]
+  },
+  "mixed": {
+    "profiled_group_ms": {
+      "other": 13.636900000000002,
+      "fusion": 14.6193
+    },
+    "ordinary_run_ms": 26.033055400000002,
+    "ordinary_n": 10,
+    "clock_hz": [
+      1000000000
+    ]
+  },
+  "all_int8": {
+    "profiled_group_ms": {
+      "other": 7.331399999999998,
+      "fusion": 12.552
+    },
+    "ordinary_run_ms": 18.5045007,
+    "ordinary_n": 10,
+    "clock_hz": [
+      1000000000
+    ]
+  }
+}

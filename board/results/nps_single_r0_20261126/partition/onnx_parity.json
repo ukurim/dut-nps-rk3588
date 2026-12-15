@@ -1,0 +1,50 @@
+[
+  {
+    "input": "empty",
+    "gate": 0.0,
+    "max_abs": {
+      "reg_p2": 0.0,
+      "cls_p2": 0.0,
+      "reg_p3": 0.0,
+      "cls_p3": 0.0,
+      "reg_p4": 0.0,
+      "cls_p4": 0.0
+    }
+  },
+  {
+    "input": "one_lsb",
+    "gate": 1.0,
+    "max_abs": {
+      "reg_p2": 0.0,
+      "cls_p2": 0.0,
+      "reg_p3": 0.0,
+      "cls_p3": 0.0,
+      "reg_p4": 0.0,
+      "cls_p4": 0.0
+    }
+  },
+  {
+    "input": "sparse",
+    "gate": 1.0,
+    "max_abs": {
+      "reg_p2": 0.0,
+      "cls_p2": 0.0,
+      "reg_p3": 0.0,
+      "cls_p3": 0.0,
+      "reg_p4": 0.0,
+      "cls_p4": 0.0
+    }
+  },
+  {
+    "input": "dense",
+    "gate": 1.0,
+    "max_abs": {
+      "reg_p2": 0.0,
+      "cls_p2": 0.0,
+      "reg_p3": 0.0,
+      "cls_p3": 0.0,
+      "reg_p4": 0.0,
+      "cls_p4": 0.0
+    }
+  }
+]

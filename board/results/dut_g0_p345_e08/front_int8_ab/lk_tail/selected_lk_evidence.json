@@ -1,0 +1,571 @@
+{
+  "flow_a": {
+    "frame": 322,
+    "end_to_end_ms": 30.337628,
+    "gmc_ms": 15.532803,
+    "stages": {
+      "pyramid": {
+        "wall_ms": 0.636397,
+        "scheduled_ms": 0.636397,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "flow": {
+        "wall_ms": 11.064901,
+        "scheduled_ms": 11.064901,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "selection": {
+        "wall_ms": 0.006125,
+        "scheduled_ms": 0.006125,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "fit": {
+        "wall_ms": 0.20416,
+        "scheduled_ms": 0.20416,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "gray_to_affine": {
+        "wall_ms": 11.911583,
+        "scheduled_ms": 11.911583,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      }
+    },
+    "rga_ms": 0.886347,
+    "residual_dispatch_ms": 0.07029,
+    "residual_ms": 2.514379,
+    "previous_points": 872,
+    "tracked_points": 872,
+    "inliers": 864,
+    "opencv_body": [
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 872,
+        "start_ns": 10077220915535,
+        "end_ns": 10077223738197,
+        "wall_ms": 2.822662,
+        "owner_cpu_ms": 2.823333,
+        "body_cpu_ms": 5.541654,
+        "owner_body_cpu_ms": 2.784248,
+        "body_calls": 128,
+        "longest_body_wall_ms": 0.063873,
+        "before_body_ms": 0.001459,
+        "after_body_ms": 0.000875,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      },
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 872,
+        "start_ns": 10077223797403,
+        "end_ns": 10077225993876,
+        "wall_ms": 2.196473,
+        "owner_cpu_ms": 2.197125,
+        "body_cpu_ms": 4.287501,
+        "owner_body_cpu_ms": 2.141123,
+        "body_calls": 135,
+        "longest_body_wall_ms": 0.04754,
+        "before_body_ms": 0.006417,
+        "after_body_ms": 0.001459,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      },
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 872,
+        "start_ns": 10077226005250,
+        "end_ns": 10077228690832,
+        "wall_ms": 2.685582,
+        "owner_cpu_ms": 2.68625,
+        "body_cpu_ms": 5.279158,
+        "owner_body_cpu_ms": 2.644249,
+        "body_calls": 151,
+        "longest_body_wall_ms": 0.079623,
+        "before_body_ms": 0.001167,
+        "after_body_ms": 0.000875,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      },
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 872,
+        "start_ns": 10077228701040,
+        "end_ns": 10077231945438,
+        "wall_ms": 3.244398,
+        "owner_cpu_ms": 3.244792,
+        "body_cpu_ms": 6.395675,
+        "owner_body_cpu_ms": 3.194048,
+        "body_calls": 133,
+        "longest_body_wall_ms": 0.08458,
+        "before_body_ms": 0.001167,
+        "after_body_ms": 0.00175,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      }
+    ],
+    "lk_parallel_calls": 4,
+    "lk_parallel_wall_ms": 10.949115,
+    "lk_all_body_cpu_ms": 21.503988,
+    "lk_owner_body_cpu_ms": 10.763668000000001,
+    "lk_owner_cpu_outside_body_ms": 0.18783200000000022,
+    "lk_flow_wall_ms": 11.064901,
+    "lk_samples": 0,
+    "lk_leaf_modules": {},
+    "lk_yield_samples": 0
+  },
+  "stacks_a": {
+    "frame": 322,
+    "end_to_end_ms": 30.529247,
+    "gmc_ms": 17.15471,
+    "stages": {
+      "pyramid": {
+        "wall_ms": 0.552399,
+        "scheduled_ms": 0.552399,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "flow": {
+        "wall_ms": 11.227064,
+        "scheduled_ms": 11.227064,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "selection": {
+        "wall_ms": 0.006416,
+        "scheduled_ms": 0.006416,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "fit": {
+        "wall_ms": 0.193077,
+        "scheduled_ms": 0.193077,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "gray_to_affine": {
+        "wall_ms": 11.978956,
+        "scheduled_ms": 11.978956,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      }
+    },
+    "rga_ms": 0.819266,
+    "residual_dispatch_ms": 0.047541,
+    "residual_ms": 4.116162,
+    "previous_points": 872,
+    "tracked_points": 872,
+    "inliers": 864,
+    "opencv_body": [
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 872,
+        "start_ns": 10109134772871,
+        "end_ns": 10109137579200,
+        "wall_ms": 2.806329,
+        "owner_cpu_ms": 2.806416,
+        "body_cpu_ms": 5.514829,
+        "owner_body_cpu_ms": 2.75479,
+        "body_calls": 132,
+        "longest_body_wall_ms": 0.064748,
+        "before_body_ms": 0.0035,
+        "after_body_ms": 0.002625,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      },
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 872,
+        "start_ns": 10109137627615,
+        "end_ns": 10109139801630,
+        "wall_ms": 2.174015,
+        "owner_cpu_ms": 2.174083,
+        "body_cpu_ms": 4.262123,
+        "owner_body_cpu_ms": 2.131793,
+        "body_calls": 131,
+        "longest_body_wall_ms": 0.043749,
+        "before_body_ms": 0.002333,
+        "after_body_ms": 0.001459,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      },
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 872,
+        "start_ns": 10109139816504,
+        "end_ns": 10109142479629,
+        "wall_ms": 2.663125,
+        "owner_cpu_ms": 2.6635,
+        "body_cpu_ms": 5.228418,
+        "owner_body_cpu_ms": 2.616249,
+        "body_calls": 155,
+        "longest_body_wall_ms": 0.081081,
+        "before_body_ms": 0.001458,
+        "after_body_ms": 0.00175,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      },
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 872,
+        "start_ns": 10109142497711,
+        "end_ns": 10109145685528,
+        "wall_ms": 3.187817,
+        "owner_cpu_ms": 3.1885,
+        "body_cpu_ms": 6.285126,
+        "owner_body_cpu_ms": 3.145623,
+        "body_calls": 128,
+        "longest_body_wall_ms": 0.087205,
+        "before_body_ms": 0.002334,
+        "after_body_ms": 0.001459,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      }
+    ],
+    "lk_parallel_calls": 4,
+    "lk_parallel_wall_ms": 10.831285999999999,
+    "lk_all_body_cpu_ms": 21.290495999999997,
+    "lk_owner_body_cpu_ms": 10.648455,
+    "lk_owner_cpu_outside_body_ms": 0.1840440000000001,
+    "lk_flow_wall_ms": 11.227064,
+    "lk_samples": 43,
+    "lk_leaf_modules": {
+      "libopencv_video.so.4.2.0": 41,
+      "libc-2.31.so": 1,
+      "flow_probe.so": 1
+    },
+    "lk_yield_samples": 1
+  },
+  "stacks_a_fp16": {
+    "frame": 322,
+    "end_to_end_ms": 39.638002,
+    "gmc_ms": 26.271923,
+    "stages": {
+      "pyramid": {
+        "wall_ms": 0.930388,
+        "scheduled_ms": 0.930388,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "flow": {
+        "wall_ms": 20.745888,
+        "scheduled_ms": 20.745888,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "selection": {
+        "wall_ms": 0.005542,
+        "scheduled_ms": 0.005542,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "fit": {
+        "wall_ms": 0.190744,
+        "scheduled_ms": 0.190744,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "gray_to_affine": {
+        "wall_ms": 21.872562,
+        "scheduled_ms": 21.872562,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      }
+    },
+    "rga_ms": 0.83589,
+    "residual_dispatch_ms": 0.060081,
+    "residual_ms": 2.463922,
+    "previous_points": 872,
+    "tracked_points": 872,
+    "inliers": 864,
+    "opencv_body": [
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 872,
+        "start_ns": 10141341994763,
+        "end_ns": 10141347612670,
+        "wall_ms": 5.617907,
+        "owner_cpu_ms": 5.618375,
+        "body_cpu_ms": 5.543995,
+        "owner_body_cpu_ms": 5.543995,
+        "body_calls": 128,
+        "longest_body_wall_ms": 0.062123,
+        "before_body_ms": 0.004959,
+        "after_body_ms": 0.002625,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      },
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 872,
+        "start_ns": 10141347664877,
+        "end_ns": 10141352026614,
+        "wall_ms": 4.361737,
+        "owner_cpu_ms": 4.362459,
+        "body_cpu_ms": 4.293334,
+        "owner_body_cpu_ms": 4.293334,
+        "body_calls": 128,
+        "longest_body_wall_ms": 0.050165,
+        "before_body_ms": 0.003208,
+        "after_body_ms": 0.001166,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      },
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 872,
+        "start_ns": 10141352040614,
+        "end_ns": 10141357368613,
+        "wall_ms": 5.327999,
+        "owner_cpu_ms": 5.32875,
+        "body_cpu_ms": 5.258753,
+        "owner_body_cpu_ms": 5.258753,
+        "body_calls": 128,
+        "longest_body_wall_ms": 0.081373,
+        "before_body_ms": 0.001166,
+        "after_body_ms": 0.002917,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      },
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 872,
+        "start_ns": 10141357392237,
+        "end_ns": 10141362191461,
+        "wall_ms": 4.799224,
+        "owner_cpu_ms": 4.799958,
+        "body_cpu_ms": 6.381969,
+        "owner_body_cpu_ms": 4.736382,
+        "body_calls": 144,
+        "longest_body_wall_ms": 0.09333,
+        "before_body_ms": 0.002917,
+        "after_body_ms": 0.002042,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      }
+    ],
+    "lk_parallel_calls": 4,
+    "lk_parallel_wall_ms": 20.106867,
+    "lk_all_body_cpu_ms": 21.478051,
+    "lk_owner_body_cpu_ms": 19.832463999999998,
+    "lk_owner_cpu_outside_body_ms": 0.27707800000000216,
+    "lk_flow_wall_ms": 20.745888,
+    "lk_samples": 81,
+    "lk_leaf_modules": {
+      "libopencv_video.so.4.2.0": 80,
+      "[vdso]": 1
+    },
+    "lk_yield_samples": 0
+  },
+  "stacks_b": {
+    "frame": 119,
+    "end_to_end_ms": 42.82611,
+    "gmc_ms": 27.544716,
+    "stages": {
+      "pyramid": {
+        "wall_ms": 1.489787,
+        "scheduled_ms": 0.599787,
+        "runnable_wait_ms": 0.89,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "flow": {
+        "wall_ms": 15.287518,
+        "scheduled_ms": 8.357518,
+        "runnable_wait_ms": 6.93,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": [
+          {
+            "at_ms": 0.029047,
+            "wall_ms": 2.059,
+            "prev_state": "R",
+            "cpu": 5,
+            "next_task": "python3"
+          },
+          {
+            "at_ms": 5.396047,
+            "wall_ms": 3.995,
+            "prev_state": "R",
+            "cpu": 4,
+            "next_task": "V8Worker"
+          }
+        ]
+      },
+      "selection": {
+        "wall_ms": 0.006125,
+        "scheduled_ms": 0.006125,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "fit": {
+        "wall_ms": 0.192494,
+        "scheduled_ms": 0.192494,
+        "runnable_wait_ms": 0.0,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": []
+      },
+      "gray_to_affine": {
+        "wall_ms": 16.975924,
+        "scheduled_ms": 9.155924,
+        "runnable_wait_ms": 7.82,
+        "sleep_ms": 0.0,
+        "unclassified_ms": 0.0,
+        "waits": [
+          {
+            "at_ms": 1.518834,
+            "wall_ms": 2.059,
+            "prev_state": "R",
+            "cpu": 5,
+            "next_task": "python3"
+          },
+          {
+            "at_ms": 6.885834,
+            "wall_ms": 3.995,
+            "prev_state": "R",
+            "cpu": 4,
+            "next_task": "V8Worker"
+          }
+        ]
+      }
+    },
+    "rga_ms": 0.837349,
+    "residual_dispatch_ms": 5.698112,
+    "residual_ms": 2.562795,
+    "previous_points": 822,
+    "tracked_points": 822,
+    "inliers": 822,
+    "opencv_body": [
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 822,
+        "start_ns": 10166422967327,
+        "end_ns": 10166426513590,
+        "wall_ms": 3.546263,
+        "owner_cpu_ms": 0.611333,
+        "body_cpu_ms": 3.941883,
+        "owner_body_cpu_ms": 0.559423,
+        "body_calls": 164,
+        "longest_body_wall_ms": 0.044623,
+        "before_body_ms": 0.008166,
+        "after_body_ms": 0.0035,
+        "voluntary_switches": 0,
+        "involuntary_switches": 2,
+        "phase": "flow"
+      },
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 822,
+        "start_ns": 10166426568713,
+        "end_ns": 10166432355490,
+        "wall_ms": 5.786777,
+        "owner_cpu_ms": 1.795792,
+        "body_cpu_ms": 3.471138,
+        "owner_body_cpu_ms": 1.723462,
+        "body_calls": 128,
+        "longest_body_wall_ms": 0.041124,
+        "before_body_ms": 0.003792,
+        "after_body_ms": 3.998333,
+        "voluntary_switches": 0,
+        "involuntary_switches": 1,
+        "phase": "flow"
+      },
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 822,
+        "start_ns": 10166432413238,
+        "end_ns": 10166434957658,
+        "wall_ms": 2.54442,
+        "owner_cpu_ms": 2.545084,
+        "body_cpu_ms": 4.920127,
+        "owner_body_cpu_ms": 2.471002,
+        "body_calls": 165,
+        "longest_body_wall_ms": 0.156037,
+        "before_body_ms": 0.022457,
+        "after_body_ms": 0.003209,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      },
+      {
+        "operation": "N2cv6detail16LKTrackerInvokerE",
+        "size": 822,
+        "start_ns": 10166434980115,
+        "end_ns": 10166437971646,
+        "wall_ms": 2.991531,
+        "owner_cpu_ms": 2.9925,
+        "body_cpu_ms": 5.88759,
+        "owner_body_cpu_ms": 2.946713,
+        "body_calls": 134,
+        "longest_body_wall_ms": 0.071164,
+        "before_body_ms": 0.002625,
+        "after_body_ms": 0.002333,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0,
+        "phase": "flow"
+      }
+    ],
+    "lk_parallel_calls": 4,
+    "lk_parallel_wall_ms": 14.868991000000001,
+    "lk_all_body_cpu_ms": 18.220738,
+    "lk_owner_body_cpu_ms": 7.7006000000000006,
+    "lk_owner_cpu_outside_body_ms": 0.24410900000000046,
+    "lk_flow_wall_ms": 15.287518,
+    "lk_samples": 32,
+    "lk_leaf_modules": {
+      "libopencv_video.so.4.2.0": 30,
+      "libopencv_core.so.4.2.0": 1,
+      "[vdso]": 1
+    },
+    "lk_yield_samples": 0
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "source": "Clip_1_000102.jpg",
+    "head_mismatches": {
+      "reg_p3": 0,
+      "cls_p3": 0,
+      "reg_p4": 0,
+      "cls_p4": 0,
+      "reg_p2": 0,
+      "cls_p2": 0
+    },
+    "threshold_differences": 0,
+    "score_max": 0.0,
+    "bbox_max": 0.0
+  },
+  {
+    "source": "Clip_1_000103.jpg",
+    "head_mismatches": {
+      "reg_p3": 0,
+      "cls_p3": 0,
+      "reg_p4": 0,
+      "cls_p4": 0,
+      "reg_p2": 0,
+      "cls_p2": 0
+    },
+    "threshold_differences": 0,
+    "score_max": 2.9802322387695312e-08,
+    "bbox_max": 0.0
+  }
+]

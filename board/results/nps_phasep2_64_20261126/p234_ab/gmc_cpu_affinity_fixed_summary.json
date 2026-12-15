@@ -1,0 +1,29 @@
+{
+  "expected_per_arm": 360,
+  "published": {
+    "default": 360,
+    "uavswarm": 360
+  },
+  "dropped": {
+    "default": 0,
+    "uavswarm": 0
+  },
+  "differences": {
+    "default": {
+      "affine_hex": 0,
+      "plane_sha256": 0,
+      "head_sha256": 0,
+      "coarse_boxes": 0,
+      "detections": 0,
+      "r0_boxes": 0
+    },
+    "uavswarm": {
+      "affine_hex": 0,
+      "plane_sha256": 0,
+      "head_sha256": 0,
+      "coarse_boxes": 0,
+      "detections": 0,
+      "r0_boxes": 0
+    }
+  }
+}

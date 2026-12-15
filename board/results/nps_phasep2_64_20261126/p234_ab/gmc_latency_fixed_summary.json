@@ -1,0 +1,51 @@
+{
+  "expected_per_arm": 360,
+  "published": {
+    "baseline": 360,
+    "resize": 360,
+    "worker": 360,
+    "pinned": 360,
+    "combined": 360
+  },
+  "dropped": {
+    "baseline": 0,
+    "resize": 0,
+    "worker": 0,
+    "pinned": 0,
+    "combined": 0
+  },
+  "differences": {
+    "resize": {
+      "affine_hex": 0,
+      "plane_sha256": 0,
+      "head_sha256": 0,
+      "coarse_boxes": 0,
+      "detections": 0,
+      "r0_boxes": 0
+    },
+    "worker": {
+      "affine_hex": 0,
+      "plane_sha256": 0,
+      "head_sha256": 0,
+      "coarse_boxes": 0,
+      "detections": 0,
+      "r0_boxes": 0
+    },
+    "pinned": {
+      "affine_hex": 0,
+      "plane_sha256": 0,
+      "head_sha256": 0,
+      "coarse_boxes": 0,
+      "detections": 0,
+      "r0_boxes": 0
+    },
+    "combined": {
+      "affine_hex": 0,
+      "plane_sha256": 0,
+      "head_sha256": 0,
+      "coarse_boxes": 0,
+      "detections": 0,
+      "r0_boxes": 0
+    }
+  }
+}
