@@ -2,27 +2,31 @@
 
 在迅为 iTOP-RK3588 开发板（ARM64 Linux）上部署 640×640 无人机小目标检测。DUT G0 P345 E08 输出粗框，NPS PhaseP2 64 对当帧候选追加 R0 精修。两套链路均用板端 H.264 实时回放验证。
 
-## DUT 三核调度与双槽流水线
+## DUT 多线程流水线与 NPU 三核调度
 
 ```mermaid
 flowchart TD
     Input["H.264 视频"] --> MPP["MPP 硬解"]
-    MPP -->|"NV12 DMA-BUF"| RGA["RGA 转色"]
+    MPP -->|"NV12 DMA-BUF"| RGA["主线程 · 取帧与 RGA 转色"]
     RGA --> Slots["双槽 A/B · 原尺寸 RGB"]
-    Slots --> Pack["NEON 缩放并写入预绑定输入"]
-    Slots --> LK["CPU · 稀疏 LK 配准与帧差"]
+    Slots --> Pack["前图线程 · NEON 写入预绑定输入"]
+    Slots --> LK["运动线程 · 顺序执行 LK 配准与帧差"]
     Pack --> Front["Core 0 · RGB 前图"]
-    LK --> Motion["Core 1 · Motion Encode"]
-    Front -->|"P3/P4/P5 共享 DMA-BUF"| Ready["同帧 RGB 与运动特征就绪"]
+    LK --> Motion["后图线程 · Core 1 Motion Encode"]
+    Front -->|"P3/P4/P5 共享 DMA-BUF"| Ready["后图线程 · 等待同帧特征就绪"]
     Motion -->|"运动特征共享 DMA-BUF"| Ready
-    Ready --> P3["Core 1 · P3 检测头"]
-    Ready --> P45["Core 2 · P4/P5 检测头"]
+    Ready --> P3["后图线程 · Core 1 P3 检测头"]
+    Ready --> P45["辅助线程 · Core 2 P4/P5 检测头"]
     P3 --> Post["同步输出 · 稀疏 DFL · NMS"]
     P45 --> Post
-    Post --> Output["粗框就绪"]
+    Post --> Output["粗框就绪 · 主线程按序取结果"]
 ```
 
-**三核调度**。Core 0 跑 RGB 前图。CPU 帧差就绪后，Core 1 可提前执行运动编码，与 RGB 前图重叠。两路特征就绪后，Core 1 跑 P3，Core 2 并行跑 P4/P5。每槽持有独立的 RKNN 上下文和缓冲区，允许相邻帧重叠执行。[调度代码](board/results/dut_g0_p345_e08/partition_runtime.py) · [异核重叠记录](board/results/dut_g0_p345_e08/OPTIMIZATION_REPORT.md)
+**多线程分工**。主线程取帧并同步调用 RGA，再提交到运动、前图和后图三个常驻工作线程。运动线程按帧序更新 LK 状态，前图线程同时准备 RGB 并提交推理。后图线程通过 `Future` 等待同帧数据。每槽独立持有 RGB 缓冲、RKNN 上下文和张量，两帧可同时在途。主线程按提交顺序取结果，等检测和运动任务都完成后再复用对应槽位。[双槽与线程交接代码](board/results/dut_g0_p345_e08/replay_dut.py#L430)
+
+**NPU 三核调度**。Core 0 执行 RGB 前图。帧差就绪后，后图线程可在 Core 1 提前执行运动编码。两路特征汇合后，后图线程在 Core 1 执行 P3，同时由辅助线程向 Core 2 提交 P4/P5。[检测头并行代码](board/results/dut_g0_p345_e08/partition_runtime.py#L41) · [异核重叠记录](board/results/dut_g0_p345_e08/OPTIMIZATION_REPORT.md)
+
+C++ 双核入口同样把运动、前图和后图拆为三个常驻线程，用 `std::condition_variable` 等待任务、`std::future` 同步结果。[C++ 实现](board/results/dut_g0_p345_e08/dut_native.cpp#L499)
 
 NPS 的三核分工是 Core 0 跑 INT8 RGB 前图，Core 1 跑 P2 运动融合后图，Core 2 对当帧候选运行 R0 骨干。[NPS 流水线图与逐段计时](docs/LATENCY_PIPELINE.md#nps--phasep2-64单-r0)
 
@@ -43,6 +47,7 @@ NPS 的三核分工是 Core 0 跑 INT8 RGB 前图，Core 1 跑 P2 运动融合�
 
 | 改造 | 同组板测结果 |
 | --- | --- |
+| DUT 单检测线程 → 前后图分线程与双槽，30 Hz | 平均检测排队 **33.97 → 0.51 ms**，发布帧数 **284/300 → 300/300** |
 | DUT 双槽两核 → 三核拆分并提前编码，30 Hz | 粗框平均 **39.33 → 32.22 ms**，P95 **46.78 → 33.95 ms** |
 | DUT 开流前预热工作线程，30 Hz | 粗框 P99 **66.29 → 33.10 ms** |
 | DUT RGB 前图 FP16 → INT8，同码流 | 前图推理平均 **21.11 → 10.71 ms**，粗框平均 **30.12 → 26.85 ms**，粗框 P99 **31.60 → 34.79 ms** |
